@@ -157,6 +157,9 @@ include:
   - _pages
   - files
 exclude:
+  # Temporarily omit CV PDFs from the published site.
+  - files/Curriculum_Vitae.pdf
+  - files/Junyi_CV_6Oct.pdf
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
